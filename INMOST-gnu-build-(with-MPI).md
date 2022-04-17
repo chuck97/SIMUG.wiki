@@ -29,7 +29,7 @@ export PETSC_ARCH=linux-gnu-release
 make all
 ``` 
 
-after that go to ```INMOST_ROOT```, make build directory and build INMOST with MPI, ParMetis and PETSc support using **gnu** compilers
+after that go to ```INMOST_ROOT```, make build directory and build **INMOST** with **MPI**, **ParMetis** and **PETSc** support using **gnu** compilers
 ```
 cd "$INMOST_ROOT"
 mkdir INMOST-gnu-build
