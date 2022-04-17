@@ -1,4 +1,4 @@
-Firstly, make sure you have **GNU** C/C++,Fortran compilers and MPI wrappers installed (if you are in **INM RAS cluster**, then you should load **gnu** and **mpich** modules ```module load gnu7 && module load mpich/3.3.2```)
+Firstly, make sure you have **GNU** C/C++,Fortran compilers and MPI wrappers installed (if you are in **INM RAS cluster**, then you should load **gnu** and **mpich** modules ```module load gnu && module load mpich/3.3.2```)
 ```
 mpicc --version
 mpicxx --version
