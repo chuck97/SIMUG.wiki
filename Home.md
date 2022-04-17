@@ -1,7 +1,7 @@
 Welcome to the SIMUG wiki!
 
-INMOST building:
-* [INMOST intel building guide](https://github.com/chuck97/INMOST_ICE/wiki/INMOST-intel-building-guide)
-* [INMOST gnu building guide](https://github.com/chuck97/INMOST_ICE/wiki/INMOST-gnu-building-guide)
+**INMOST building**:
+* [INMOST **gnu (with MPI)** building guide](https://github.com/chuck97/SIMUG/wiki/INMOST-gnu-build-(with-MPI))
+* [INMOST **intel (with MPI)**  building guide]()
 
 
