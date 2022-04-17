@@ -1,7 +1,8 @@
-Firstly, make sure you have GNU C/C++ compilers and git installed
+Firstly, make sure you have GNU C/C++,Fortran compilers and git installed
 ```
 gcc --version
 g++ --version
+gfortran --version
 git --version
 ```
 If everything is all right you will have versions in terminal. Then make folder for INMOST compilation
@@ -25,8 +26,8 @@ After that configure and build PETSc source code with additional ParMetis suppor
 ```
 cd petsc-3.5.2
 export PETSC_DIR="`pwd`"
-export PETSC_ARCH=linux-gnu-debug
-./configure --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1  --with-shared-libraries=0 --with-debugging=0 --with-x=0 --with-x11=0
+export PETSC_ARCH=linux-gnu-release
+./configure --with-cc=gcc --with-cxx=g++ --with-fc=gfortran --download-f2cblaslapack --download-metis --download-parmetis --with-mpi=1 --with-shared-libraries=0 --with-debugging=0
 make all
 ``` 
 
