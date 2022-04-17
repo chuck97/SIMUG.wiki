@@ -8,7 +8,7 @@ Welcome to the SIMUG wiki!
 **Obtaining nlohmann::json**:
 * [Cloning **nlohmann::jsonjson** library from github]()
 
-**Obtaining Catch2 **:
+**Obtaining Catch2**:
 * [Cloning **Catch2** library from github]()
 
 
