@@ -1,4 +1,4 @@
-Welcome to the SIMUG wiki!
+Here are guides for building third-party libraries required for SIMUG and instructions how compile model code.
 
 **INMOST building**:
 * [INMOST+PETSc+ParMetis **gnu** (with MPI) building guide](https://github.com/chuck97/SIMUG/wiki/INMOST-gnu-build-(with-MPI))
