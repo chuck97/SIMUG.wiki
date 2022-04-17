@@ -14,13 +14,13 @@ And clone INMOST github repository
 ```
 git clone https://github.com/INMOST-DEV/INMOST.git INMOST-src
 ```
-Then download and unzip PETSc (you may use direct link as well)
+Then download and unzip **PETSc** (you may use direct link as well)
 ```
 wget http://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.5.2.tar.gz
 tar zxf petsc-lite-3.5.2.tar.gz
 ```
 
-After that configure and build PETSc source code with additional ParMetis support using **gnu** compilers
+After that configure and build **PETSc** source code with additional **ParMetis** support using **gnu** compilers
 ```
 cd petsc-3.5.2
 export PETSC_DIR="`pwd`"
