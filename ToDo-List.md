@@ -1,3 +1,3 @@
-* Make Mute() method for GridData class, that mutes grid variable (do not writes it to vtu);
-* Make UnMute() method for GridData class, that unmutes grid variable (writes it to vtu);
-* Add Local Basis info in GridData descendants;
+* Make **Mute()** method for GridData class, that mutes grid variable (do not writes it to vtu);
+* Make **UnMute()** method for GridData class, that unmutes grid variable (writes it to vtu);
+* Add **local basis info** in GridData descendants;
