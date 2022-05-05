@@ -2,4 +2,4 @@
 * ~~Make **Unmute()** method for GridData class, that unmutes grid variable (writes it to vtu)~~;
 * Assign **coordinates** for mesh elements in IceMesh class;
 * Compute **local basis info** to grid_info in IceMesh class;
-* Assign prognistic variables for mesh elements in IceMesh class;
+* Assign **prognistic variables** for mesh elements in IceMesh class;
