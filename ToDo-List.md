@@ -4,3 +4,4 @@
 * Compute **local basis info** to grid_info in IceMesh class;
 * Assign **prognistic variables** for mesh elements in IceMesh class;
 * Mute all **temporal tags** after grid construction;
+* Make **Exchange()** method for GridData class;
