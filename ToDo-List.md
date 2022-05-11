@@ -8,3 +8,4 @@
 * ~~Make **Mute()** method for **GridInfo** class~~ 
 * Make **Forcing** classes (IceForcing, AirForcing, WaterForcing);
 * Update json-file configuration;
+* Update Advection Solver class
