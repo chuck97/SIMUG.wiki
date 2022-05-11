@@ -7,3 +7,4 @@
 * ~~Make **Exchange()** method for **GridData** class~~;
 * ~~Make **Mute()** method for **GridInfo** class~~ 
 * Make **Forcing** classes (IceForcing, AirForcing, WaterForcing);
+* Update json-file configuration;
