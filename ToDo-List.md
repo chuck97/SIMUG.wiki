@@ -7,7 +7,7 @@
 * ~~Mute all **temporal tags** after grid construction~~;
 * ~~Make **Exchange()** method for **GridData** class~~;
 * ~~Make **Mute()** method for **GridInfo** class~~ 
-* Change the **square grid** size to 1;
+* ~~Change the **square grid** size to 1~~;
 * Make **Forcing** classes (IceForcing, AirForcing, WaterForcing);
 * Update **json-file configuration**;
 * Update **AdvectionSolver** class
