@@ -9,5 +9,5 @@
 * ~~Make **Mute()** method for **GridInfo** class~~ 
 * Change the **square grid** size to 1;
 * Make **Forcing** classes (IceForcing, AirForcing, WaterForcing);
-* Update json-file configuration;
+* Update **json-file configuration**;
 * Update **AdvectionSolver** class
