@@ -11,4 +11,5 @@
 * Make **Forcing** classes (IceForcing, AirForcing, WaterForcing);
 * Update **json-file configuration**;
 * Update **AdvectionSolver** class;
-* Make nice README with experiment run examples;
+* Make nice **README** with experiment run examples;
+* Start to write **Doxygen** documentation;
