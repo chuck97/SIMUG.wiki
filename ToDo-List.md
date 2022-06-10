@@ -8,8 +8,13 @@
 * ~~Make **Exchange()** method for **GridData** class~~;
 * ~~Make **Mute()** method for **GridInfo** class~~ 
 * ~~Change the **square grid** size to 1~~;
-* Make **Forcing** classes (IceForcing, AirForcing, WaterForcing);
+* ~~Make **Forcing** classes (IceForcing, AirForcing, WaterForcing)~~;
 * Update **json-file configuration**;
-* Update **AdvectionSolver** class;
+* ~~Update **AdvectionSolver** class~~;
+* Update **FCT** procedure in **AgridAdvectionSolver** class;
+* Move **Solver initialization** inside **AgridAdvectionSolver** class;
+* Optimize **RHS assembling** procedure (in terms of matrix-vector multiplications) in **AgridAdvectionSolver** class;
+* Implement **OpenMP optimization** in **Mesh** and **AdvectionSolver** classes;
+* Crete **CGridAdvectionSolver** class and implement simple **FOU** space discretization;
 * Make nice **README** with experiment run examples;
 * Start to write **Doxygen** documentation;
