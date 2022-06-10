@@ -18,4 +18,4 @@
 * Crete **CGridAdvectionSolver** class and implement simple **FOU** space discretization;
 * Make nice **README** with experiment run examples;
 * Start to write **Doxygen** documentation;
-* Find out a way to display **edge velocities**;
+* Find a way to display **edge velocities**;
