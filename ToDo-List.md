@@ -19,3 +19,4 @@
 * Make nice **README** with experiment run examples;
 * Start to write **Doxygen** documentation;
 * Find a way to display **edge velocities**;
+* Create headers directory and move assemble all headers; 
